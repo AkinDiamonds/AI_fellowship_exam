@@ -50,7 +50,7 @@ while True:
 
 # I completed missing parts of this program.
 while True:
-    user_input = input("Enter a number (or type 'exit' to quit): ")
+    user_input = input("Enter a number (or type 'exit' to quit): ").lower()
     if user_input == "exit":
         print("Goodbye!")
         break        # break out of loop
@@ -70,7 +70,7 @@ while True:
 
 # I debugged the code below and fixed its errors
 while True:
-    age = (input("Enter your age (or type exit to quit): "))
+    age = input("Enter your age (or type exit to quit): ").lower()
     if age == "exit":
         print("Goodbye!")
         break
